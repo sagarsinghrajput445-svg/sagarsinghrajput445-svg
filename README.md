@@ -1,16 +1,13 @@
-## Hi there 👋
+html
+<p align="center">
+  <a href="https://leetcode.com/u/sagarsingh_0001/">
+    <img src="https://leetcard.jacoblin.cool/sagarsingh_0001?theme=dark" alt="Sagar Singh LeetCode Stats"/>
+  </a>
+</p>
 
-<!--
-**sagarsinghrajput445-svg/sagarsinghrajput445-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://leetcode.com/u/sagarsingh_0001/">
+    <img src="https://img.shields.io/badge/View%20My%20LeetCode%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode Profile"/>
+  </a>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
